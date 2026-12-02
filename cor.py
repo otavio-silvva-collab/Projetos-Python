@@ -1,0 +1,1 @@
+print("\033[7;30;31m O Otávio é zika\033[m ")
